@@ -27,19 +27,19 @@ msgstr "Port autonomo di Mednafen WonderSwan su libretro, a sua volta un fork di
 
 msgctxt "#30001"
 msgid "Display Rotation"
-msgstr "Rotazione display"
+msgstr "Rotazione Display"
 
 msgctxt "#30002"
 msgid "Rotate Button Mappings"
-msgstr "Mappatura pulsanti con rotazione"
+msgstr "Mapping Pulsante Di Rotazione"
 
 msgctxt "#30003"
 msgid "Color Palette"
-msgstr "Tavolozza colori"
+msgstr "Tavolozza Colore"
 
 msgctxt "#30004"
 msgid "Color Depth (Restart Required)"
-msgstr "Profondità colore (riavvio richiesto)"
+msgstr "Profondità Colore (Riavvio Richiesto)"
 
 msgctxt "#30005"
 msgid "Frameskip"
@@ -47,7 +47,7 @@ msgstr "Salto fotogrammi"
 
 msgctxt "#30006"
 msgid "Frameskip Threshold (%)"
-msgstr "Soglia di salto fotogrammi (%)"
+msgstr "Soglia salto fotogrammi (%)"
 
 msgctxt "#30007"
 msgid "60Hz Mode"
@@ -55,11 +55,11 @@ msgstr "Modalità 60Hz"
 
 msgctxt "#30008"
 msgid "Sound Output Sample Rate"
-msgstr "Frequenza di campionamento uscita audio"
+msgstr "Campionatura Uscita Suono"
 
 msgctxt "#30009"
 msgid "Audio Filter"
-msgstr "Filtro audio"
+msgstr "Filtro Audio"
 
 msgctxt "#30010"
 msgid "Language (Restart Required)"
@@ -267,11 +267,11 @@ msgstr "Rosa fiore"
 
 msgctxt "#30061"
 msgid "Bubbles Blue"
-msgstr "Blu Bubbles"
+msgstr "Blu Bolle"
 
 msgctxt "#30062"
 msgid "Buttercup Green"
-msgstr "Verde Buttercup"
+msgstr "Buttercup Verde"
 
 msgctxt "#30063"
 msgid "Digivice"
@@ -307,7 +307,7 @@ msgstr "Labo Fawn"
 
 msgctxt "#30071"
 msgid "Legendary Super Saiyan"
-msgstr "Super Saiyan leggendario"
+msgstr "Super Saiyan Leggendario"
 
 msgctxt "#30072"
 msgid "Microvision"
@@ -355,11 +355,11 @@ msgstr "Milioni (24-bit)"
 
 msgctxt "#30083"
 msgid "Skip frames to avoid audio buffer under-run (crackling). Improves performance at the expense of visual smoothness. 'Auto' skips frames when advised by the frontend. 'Manual' utilizes the 'Frameskip Threshold (%)' setting."
-msgstr "Salta i fotogrammi per evitare la sottoesecuzione del buffer audio (crackling). Migliora le prestazioni a scapito della fluidità visiva. 'Auto' salta i fotogrammi quando consigliato dal frontend. 'Manuale' utilizza l'impostazione 'Soglia di salto fotogrammi (%)'."
+msgstr "Salta i fotogrammi per evitare la sottoesecuzione del buffer audio (crackling). Migliora le prestazioni a scapito della fluidità visiva. 'Auto' salta i quadri quando consigliato dal frontend. 'Manuale' utilizza l'impostazione 'Frameskip Threshold (%)'."
 
 msgctxt "#30084"
 msgid "When 'Frameskip' is set to 'Manual', this specifies the audio buffer occupancy threshold (percentage) below which frames will be skipped. Higher values reduce the risk of crackling by causing frames to be dropped more frequently."
-msgstr "Quando 'Salto fotogrammi' è impostato su 'Manuale', specifica la soglia di occupazione del buffer audio (percentuale) al di sotto della quale i fotogrammi verranno saltati. Valori più alti riducono il rischio di crepitii, ma causano un salto più frequente dei fotogrammi."
+msgstr "Quando 'Frameskip' è impostato a 'Manuale', specifica la soglia di occupazione del buffer audio (percentuale) al di sotto della quale i quadri verranno saltati. Valori più elevati riducono il rischio di rompere causando un calo più frequente dei fotogrammi."
 
 msgctxt "#30085"
 msgid "Update the display at 60Hz instead of the native 75Hz WonderSwan refresh rate by dropping every fifth frame. Reduces video smoothness, but avoids screen tearing on displays that do not support native operation above 60Hz."

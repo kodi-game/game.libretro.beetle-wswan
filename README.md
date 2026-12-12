@@ -6,7 +6,7 @@ Standalone port of Mednafen WonderSwan to libretro, itself a fork of Cygne.
 
 ### License
 
-GPLv2
+GPL-2.0-or-later
 
 ### Icon
 
